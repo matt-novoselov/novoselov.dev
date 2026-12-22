@@ -1,262 +1,371 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker</title>
-    <meta name="description" content="Matt Novoselov is an iOS and visionOS AR/XR engineer at Sony and public speaker on spatial computing, Swift, robotics, and immersive technology.">
-    <meta name="author" content="Matt Novoselov">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="theme-color" content="#f8fafc">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker</title>
+  <meta name="description" content="Matt Novoselov is an iOS and visionOS AR/XR engineer at Sony and public speaker on spatial computing, Swift, robotics, and immersive technology.">
+  <meta name="author" content="Matt Novoselov">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#f8fafc">
 
-    <link rel="canonical" href="https://novoselov.dev/">
-    <link rel="icon" href="https://gravatar.com/avatar/a2f97ee6edca56d41b9186831955d41194c363553ac3ca0792849bdd241d2376?s=200" type="image/png">
-    <link rel="preconnect" href="https://a.coffee">
+  <link rel="canonical" href="https://novoselov.dev/">
+  <link rel="icon" href="assets/matt-avatar.png" type="image/png">
 
-    <meta property="og:type" content="profile">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:site_name" content="Matt Novoselov">
-    <meta property="og:title" content="Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker">
-    <meta property="og:description" content="Award-winning apps, spatial experiences, Swift tools, and public talks on visionOS, spatial computing, and robotics.">
-    <meta property="og:url" content="https://novoselov.dev/">
-    <meta property="og:image" content="https://novoselov.dev/static/matt-novoselov-og.jpg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Swift Student Challenge Winner artwork">
-    <meta property="profile:first_name" content="Matt">
-    <meta property="profile:last_name" content="Novoselov">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Matt Novoselov">
+  <meta property="og:title" content="Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker">
+  <meta property="og:description" content="Award-winning apps, spatial experiences, Swift tools, and public talks on visionOS, spatial computing, and robotics.">
+  <meta property="og:url" content="https://novoselov.dev/">
+  <meta property="og:image" content="https://novoselov.dev/static/matt-novoselov-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Swift Student Challenge Winner artwork">
+  <meta property="profile:first_name" content="Matt">
+  <meta property="profile:last_name" content="Novoselov">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker">
-    <meta name="twitter:description" content="Award-winning apps, spatial experiences, Swift tools, and public talks on visionOS, spatial computing, and robotics.">
-    <meta name="twitter:image" content="https://novoselov.dev/static/matt-novoselov-og.jpg">
-    <meta name="twitter:image:alt" content="Swift Student Challenge Winner artwork">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Matt Novoselov — iOS, visionOS &amp; XR Engineer and Speaker">
+  <meta name="twitter:description" content="Award-winning apps, spatial experiences, Swift tools, and public talks on visionOS, spatial computing, and robotics.">
+  <meta name="twitter:image" content="https://novoselov.dev/static/matt-novoselov-og.jpg">
+  <meta name="twitter:image:alt" content="Swift Student Challenge Winner artwork">
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "WebSite",
-                "@id": "https://novoselov.dev/#website",
-                "url": "https://novoselov.dev/",
-                "name": "Matt Novoselov",
-                "alternateName": "novoselov.dev"
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@graph": [
+          {
+              "@type": "WebSite",
+              "@id": "https://novoselov.dev/#website",
+              "url": "https://novoselov.dev/",
+              "name": "Matt Novoselov",
+              "alternateName": "novoselov.dev"
 
-            },
-            {
-                "@type": "ProfilePage",
-                "@id": "https://novoselov.dev/#profile",
-                "url": "https://novoselov.dev/",
-                "name": "Matt Novoselov — iOS and visionOS Engineer and Public Speaker",
-                "description": "Portfolio of Matt Novoselov, an iOS and visionOS AR/XR software engineer at Sony and public speaker on spatial computing, Swift, and robotics.",
+          },
+          {
+              "@type": "ProfilePage",
+              "@id": "https://novoselov.dev/#profile",
+              "url": "https://novoselov.dev/",
+              "name": "Matt Novoselov — iOS and visionOS Engineer and Public Speaker",
+              "description": "Portfolio of Matt Novoselov, an iOS and visionOS AR/XR software engineer at Sony and public speaker on spatial computing, Swift, and robotics.",
 
-                "isPartOf": {
-                    "@id": "https://novoselov.dev/#website"
-                },
-                "mainEntity": {
-                    "@id": "https://novoselov.dev/#matt"
-                }
-            },
-            {
-                "@type": "Person",
-                "@id": "https://novoselov.dev/#matt",
-                "name": "Matt Novoselov",
-                "url": "https://novoselov.dev/",
-                "image": "https://gravatar.com/avatar/a2f97ee6edca56d41b9186831955d41194c363553ac3ca0792849bdd241d2376?s=1200",
-                "jobTitle": [
-                    "iOS and visionOS AR/XR Software Engineer",
-                    "Public Speaker"
-                ],
-                "description": "Software engineer at Sony and public speaker based in London, United Kingdom, building and speaking about augmented reality (AR), extended reality (XR), mixed reality (MR), and spatial computing.",
-                "homeLocation": {
-                    "@type": "Place",
-                    "name": "London, UK",
-                    "address": {
-                        "@type": "PostalAddress",
-                        "addressLocality": "London",
-                        "addressCountry": "GB"
-                    }
-                },
-                "knowsAbout": [
-                    "Augmented Reality (AR)",
-                    "Extended Reality (XR)",
-                    "Mixed Reality (MR)",
-                    "Spatial Computing",
-                    "iOS",
-                    "visionOS",
-                    "Swift",
-                    "Robotics",
-                    "Public Speaking"
-                ],
-                "hasOccupation": [
-                    {
-                        "@type": "Occupation",
-                        "name": "iOS and visionOS AR/XR Software Engineer",
-                        "occupationLocation": {
-                            "@type": "City",
-                            "name": "London"
-                        }
-                    },
-                    {
-                        "@type": "Occupation",
-                        "name": "Public Speaker",
-                        "description": "Conference, meetup, and panel speaker on visionOS, spatial computing, Swift, robotics, and immersive technology."
-                    }
-                ],
-                "worksFor": {
-                    "@type": "Organization",
-                    "name": "Sony"
-                },
-                "performerIn": [
-                    {
-                        "@type": "Event",
-                        "name": "NSLondon — visionOS and Spatial Computing",
-                        "description": "A talk about how visionOS and spatial computing are being used across industries to solve real-world problems.",
-                        "url": "https://www.linkedin.com/posts/matt-novoselov_nslondon-visionos-spatialcomputing-activity-7507039136781037568-rfuE",
-                        "image": "https://novoselov.dev/static/speaker_2.webp",
-                        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-                    },
-                    {
-                        "@type": "Event",
-                        "name": "iOSDevUK 2026 — visionOS Business Use Cases",
-                        "description": "A conference talk exploring practical business use cases for visionOS.",
-                        "url": "https://youtu.be/Eh10rG9tRfE",
-                        "image": "https://novoselov.dev/static/speaker_5.webp",
-                        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-                    },
-                    {
-                        "@type": "Event",
-                        "name": "ICSR 2025 — International Conference on Social Robotics",
-                        "description": "A research presentation about visionOS, spatial computing, and XR robotic teleoperation.",
-                        "url": "https://www.linkedin.com/posts/matt-novoselov_icsr2025-visionos-robotics-activity-7372713109012271104-pDtd",
-                        "image": "https://novoselov.dev/static/speaker_4.webp",
-                        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-                    },
-                    {
-                        "@type": "Event",
-                        "name": "10 Years of Apple Developer Academy — Alumni Q&A Panel",
-                        "description": "An alumni Q&A panel celebrating ten years of the Apple Developer Academy at the University of Naples Federico II.",
-                        "url": "https://www.linkedin.com/posts/matt-novoselov_appledeveloperacademy-apple-uninafedericoii-activity-7476023452462718976-rqyB",
-                        "image": "https://novoselov.dev/static/speaker_1.webp",
-                        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                        "subjectOf": {
-                            "@type": "VideoObject",
-                            "name": "10 Years of Apple Developer Academy",
-                            "contentUrl": "https://vimeo.com/1213913951",
-                            "thumbnailUrl": "https://novoselov.dev/static/speaker_3.webp"
-                        }
-                    }
-                ],
-                "sameAs": [
-                    "https://github.com/matt-novoselov",
-                    "https://linkedin.com/in/matt-novoselov",
-                    "https://a.coffee/matt"
-                ]
-            }
-        ]
-    }
-    </script>
-
-    <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        iframe { 
-            width: 100%;
-            height: 100%;
-            border: none; 
-            display: block;
-        }
-        .visually-hidden {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            clip-path: inset(50%);
-            white-space: nowrap;
-            border: 0;
-        }
-    </style>
+              "isPartOf": {
+                  "@id": "https://novoselov.dev/#website"
+              },
+              "mainEntity": {
+                  "@id": "https://novoselov.dev/#matt"
+              }
+          },
+          {
+              "@type": "Person",
+              "@id": "https://novoselov.dev/#matt",
+              "name": "Matt Novoselov",
+              "url": "https://novoselov.dev/",
+              "image": "https://novoselov.dev/assets/matt-avatar.png",
+              "jobTitle": [
+                  "iOS and visionOS AR/XR Software Engineer",
+                  "Public Speaker"
+              ],
+              "description": "Software engineer at Sony and public speaker based in London, United Kingdom, building and speaking about augmented reality (AR), extended reality (XR), mixed reality (MR), and spatial computing.",
+              "homeLocation": {
+                  "@type": "Place",
+                  "name": "London, UK",
+                  "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "London",
+                      "addressCountry": "GB"
+                  }
+              },
+              "knowsAbout": [
+                  "Augmented Reality (AR)",
+                  "Extended Reality (XR)",
+                  "Mixed Reality (MR)",
+                  "Spatial Computing",
+                  "iOS",
+                  "visionOS",
+                  "Swift",
+                  "Robotics",
+                  "Public Speaking"
+              ],
+              "hasOccupation": [
+                  {
+                      "@type": "Occupation",
+                      "name": "iOS and visionOS AR/XR Software Engineer",
+                      "occupationLocation": {
+                          "@type": "City",
+                          "name": "London"
+                      }
+                  },
+                  {
+                      "@type": "Occupation",
+                      "name": "Public Speaker",
+                      "description": "Conference, meetup, and panel speaker on visionOS, spatial computing, Swift, robotics, and immersive technology."
+                  }
+              ],
+              "worksFor": {
+                  "@type": "Organization",
+                  "name": "Sony"
+              },
+              "performerIn": [
+                  {
+                      "@type": "Event",
+                      "name": "NSLondon — visionOS and Spatial Computing",
+                      "description": "A talk about how visionOS and spatial computing are being used across industries to solve real-world problems.",
+                      "url": "https://www.linkedin.com/posts/matt-novoselov_nslondon-visionos-spatialcomputing-activity-7507039136781037568-rfuE",
+                      "image": "https://novoselov.dev/static/speaker_2.webp",
+                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+                  },
+                  {
+                      "@type": "Event",
+                      "name": "iOSDevUK 2026 — visionOS Business Use Cases",
+                      "description": "A conference talk exploring practical business use cases for visionOS.",
+                      "url": "https://youtu.be/Eh10rG9tRfE",
+                      "image": "https://novoselov.dev/static/speaker_5.webp",
+                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+                  },
+                  {
+                      "@type": "Event",
+                      "name": "ICSR 2025 — International Conference on Social Robotics",
+                      "description": "A research presentation about visionOS, spatial computing, and XR robotic teleoperation.",
+                      "url": "https://www.linkedin.com/posts/matt-novoselov_icsr2025-visionos-robotics-activity-7372713109012271104-pDtd",
+                      "image": "https://novoselov.dev/static/speaker_4.webp",
+                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+                  },
+                  {
+                      "@type": "Event",
+                      "name": "10 Years of Apple Developer Academy — Alumni Q&A Panel",
+                      "description": "An alumni Q&A panel celebrating ten years of the Apple Developer Academy at the University of Naples Federico II.",
+                      "url": "https://www.linkedin.com/posts/matt-novoselov_appledeveloperacademy-apple-uninafedericoii-activity-7476023452462718976-rqyB",
+                      "image": "https://novoselov.dev/static/speaker_1.webp",
+                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                      "subjectOf": {
+                          "@type": "VideoObject",
+                          "name": "10 Years of Apple Developer Academy",
+                          "contentUrl": "https://vimeo.com/1213913951",
+                          "thumbnailUrl": "https://novoselov.dev/static/speaker_3.webp"
+                      }
+                  }
+              ],
+              "sameAs": [
+                  "https://github.com/matt-novoselov",
+                  "https://linkedin.com/in/matt-novoselov",
+                  "https://a.coffee/matt"
+              ]
+          }
+      ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="glass-captions.js" defer></script>
 </head>
 <body>
-    <main id="portfolio-summary" class="visually-hidden">
-        <header>
-            <h1>Matt Novoselov</h1>
-            <p id="portfolio-description">iOS and visionOS Software Engineer at Sony.</p>
-        </header>
+  <main class="page">
+    <div class="board">
+      <header class="card profile">
+        <h1>
+          <img src="assets/matt-avatar.png" width="80" height="80" alt="">
+          <span>Matt Novoselov</span>
+        </h1>
+        <p class="bio">iOS and visionOS XR Software Engineer @ Sony</p>
+        <p class="contact"><a href="mailto:novoselov.jobs@gmail.com">novoselov.jobs@<wbr>gmail.com</a></p>
+      </header>
 
-        <section aria-labelledby="selected-projects">
-            <h2 id="selected-projects">Selected projects</h2>
+      <figure class="card image-card preview">
+        <img src="static/map-london.webp" width="1240" height="1240" alt="Street map with a blue location marker">
+        <figcaption class="glass-caption glass-caption--clear">London, UK</figcaption>
+      </figure>
 
-            <article>
-                <h3>Findy</h3>
-                <p>An award-winning app that helps people with vision loss locate their belongings using AI and augmented reality.</p>
-            </article>
+      <a class="card link-card" href="https://linkedin.com/in/matt-novoselov" target="_blank" rel="noopener">
+        <img class="link-icon" src="assets/linkedin.png" width="32" height="32" alt="">
+        <span class="link-title">LinkedIn</span>
+        <span class="link-address">linkedin.com/in/matt-novoselov</span>
+      </a>
 
-            <article>
-                <h3>Topple Tower</h3>
-                <p>A multiplayer Jenga game for visionOS with SharePlay, realistic physics, and hand-tracking controls.</p>
-            </article>
+      <a class="card link-card" href="https://github.com/matt-novoselov" target="_blank" rel="noopener">
+        <img class="link-icon" src="assets/github.svg" width="32" height="32" alt="">
+        <span class="link-title">GitHub</span>
+        <span class="link-address">github.com/matt-novoselov</span>
+      </a>
 
-            <article>
-                <h3>RoboKit</h3>
-                <p>A Swift framework for controlling robots from visionOS.</p>
-            </article>
+      <section class="project" aria-labelledby="virtual-filmmaker">
+        <h2 id="virtual-filmmaker">Virtual Filmmaker</h2>
 
-            <article>
-                <h3>Yaha</h3>
-                <p>An offline emergency app with country-specific emergency numbers, first-aid tips, and conversation support.</p>
-            </article>
-        </section>
+        <div class="card image-card image-card--transparent image-card--cutout desktop-half">
+          <img src="static/vfm-iphone-duo.webp" width="1888" height="1368"
+            alt="Virtual Filmmaker on a foldable phone, with a dinosaur placed in a field">
+        </div>
 
-        <section id="public-speaking" aria-labelledby="public-speaking-title">
-            <h2 id="public-speaking-title">Public Speaker</h2>
-            <p>Matt speaks at international conferences, developer meetups, and industry panels about visionOS, spatial computing, Swift, robotics, and immersive technology.</p>
+        <figure class="card image-card desktop-half" aria-labelledby="dragon-title">
+          <a class="preview" href="https://youtu.be/cagQ7pqkTK8?t=201" target="_blank" rel="noopener"
+            aria-label="Watch House of the Dragon Season 3 behind the scenes on YouTube" aria-describedby="dragon-caption">
+            <video src="static/vfm_hod_s3.mp4" poster="static/vfm_hod_s3.webp" width="1280" height="720"
+              autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="glass-caption">
+              <strong id="dragon-title">House of the Dragon - Season 3</strong>
+              <span class="glass-caption-detail" id="dragon-caption">Virtual Filmmaker is used in Behind The Scenes footage</span>
+            </span>
+          </a>
+        </figure>
 
-            <article>
-                <h3>NSLondon — visionOS and Spatial Computing</h3>
-                <p>A talk for London's iOS developer community about real-world visionOS and spatial computing use cases across industries.</p>
-                <a href="https://www.linkedin.com/posts/matt-novoselov_nslondon-visionos-spatialcomputing-activity-7507039136781037568-rfuE">View the NSLondon talk highlights</a>
-                <img src="/static/speaker_2.webp" alt="Matt Novoselov speaking about visionOS and spatial computing at NSLondon in London">
-            </article>
+        <div class="card copy wide">
+          <p><strong>Virtual Filmmaker</strong> is an iOS &amp; visionOS <strong>XR app</strong> that lets film crews place
+            <strong>digital characters</strong> and props into real locations, helping them
+            <strong>visualize scenes</strong> and plan shots before cameras roll.</p>
+        </div>
+      </section>
 
-            <article>
-                <h3>iOSDevUK 2026 — visionOS Business Use Cases</h3>
-                <p>A conference session exploring practical ways businesses can use visionOS and spatial computing.</p>
-                <a href="https://youtu.be/Eh10rG9tRfE">Watch the iOSDevUK talk</a>
-                <img src="/static/speaker_5.webp" alt="Matt Novoselov presenting visionOS business use cases at iOSDevUK 2026">
-            </article>
+      <section class="project" aria-labelledby="findy">
+        <h2 id="findy">Findy</h2>
 
-            <article>
-                <h3>ICSR 2025 — International Conference on Social Robotics</h3>
-                <p>A research presentation about using visionOS and extended reality for robotic teleoperation and human–robot interaction.</p>
-                <a href="https://www.linkedin.com/posts/matt-novoselov_icsr2025-visionos-robotics-activity-7372713109012271104-pDtd">Read about the ICSR 2025 presentation</a>
-                <img src="/static/speaker_4.webp" alt="Matt Novoselov presenting visionOS research at the International Conference on Social Robotics 2025">
-            </article>
+        <div class="card image-card image-card--transparent image-card--cutout findy-demo feature ratio-four-three wide">
+          <video src="static/findy_video.mp4" poster="static/findy_video.webp" width="800" height="800"
+            autoplay muted loop playsinline preload="metadata" role="img" aria-label="Animated Findy app demonstration"></video>
+        </div>
 
-            <article>
-                <h3>10 Years of Apple Developer Academy — Alumni Q&amp;A Panel</h3>
-                <p>An alumni panel reflecting on the journeys, lessons, and careers that began at the Apple Developer Academy at the University of Naples Federico II.</p>
-                <a href="https://vimeo.com/1213913951">Watch the Apple Developer Academy anniversary video</a>
-                <img src="/static/speaker_1.webp" alt="Matt Novoselov speaking on the Apple Developer Academy 10-year alumni panel">
-                <img src="/static/speaker_3.webp" alt="Matt Novoselov featured in the 10 Years of Apple Developer Academy video">
-            </article>
-        </section>
-    </main>
+        <div class="card image-card image-card--transparent desktop-half">
+          <img src="static/swift_student_challenge_image.webp" width="1920" height="730"
+            alt="Swift Student Challenge award" loading="lazy">
+        </div>
 
-    <iframe
-        src="https://a.coffee/matt"
-        title="Matt Novoselov's portfolio"
-        aria-describedby="portfolio-description"
-    ></iframe>
+        <div class="card copy desktop-half">
+          <p><strong>Award-winning</strong> <strong>app</strong> that helps users with vision loss to capture, train, and
+            <strong>locate their belongings</strong> using <strong>AI and AR</strong>.</p>
+        </div>
+
+        <a class="card link-card desktop-half" href="https://youtu.be/2LPPNqYNvL0" target="_blank" rel="noopener">
+          <img class="link-icon" src="assets/youtube.png" width="32" height="32" alt="">
+          <span class="link-title">Video Recording</span>
+          <span class="link-address">youtu.be/2LPPNqYNvL0</span>
+        </a>
+
+        <a class="card link-card desktop-half" href="https://github.com/matt-novoselov/Findy" target="_blank" rel="noopener">
+          <img class="link-icon" src="assets/github.svg" width="32" height="32" alt="">
+          <span class="link-title">Source Code</span>
+          <span class="link-address">github.com/matt-novoselov/Findy</span>
+        </a>
+      </section>
+
+      <section class="project" aria-labelledby="topple-tower">
+        <h2 id="topple-tower">Topple Tower</h2>
+
+        <div class="card image-card ratio-wide desktop-half">
+          <img src="static/topple_tower_title_image.webp" width="1920" height="1080"
+            alt="Topple Tower title artwork" loading="lazy">
+        </div>
+
+        <div class="card image-card ratio-wide desktop-half">
+          <img src="static/topple_tower_promo_image.webp" width="1920" height="1080"
+            alt="Topple Tower gameplay on Apple Vision Pro" loading="lazy">
+        </div>
+
+        <div class="card copy desktop-half">
+          <p><strong>A</strong> <strong>multiplayer Jenga game</strong> for VisionOS - compete with friends via
+            <strong>SharePlay</strong> while stacking blocks using realistic physics and intuitive hand-tracking controls.</p>
+        </div>
+
+        <a class="card link-card desktop-half" href="https://apps.apple.com/app/id6673904973" target="_blank" rel="noopener">
+          <img class="link-icon" src="assets/app-store.png" width="32" height="32" alt="">
+          <span class="link-title">Download Now</span>
+          <span class="link-address">apps.apple.com/app/id6673904973</span>
+        </a>
+      </section>
+
+      <section class="project" aria-labelledby="robokit">
+        <h2 id="robokit">RoboKit</h2>
+
+        <div class="card image-card feature ratio-wide wide">
+          <video src="static/robokit_video.mp4" poster="static/robokit_video.webp" width="960" height="540"
+            autoplay muted loop playsinline preload="metadata" role="img" aria-label="Animated demonstration of RoboKit on visionOS"></video>
+        </div>
+
+        <a class="card link-card" href="https://robokit.vercel.app/" target="_blank" rel="noopener">
+          <img class="link-icon" src="assets/robokit.ico" width="32" height="32" alt="">
+          <span class="link-title">Landing Page</span>
+          <span class="link-address">robokit.vercel.app</span>
+        </a>
+
+        <a class="card link-card" href="https://github.com/Spacial-Dragons/RoboKit" target="_blank" rel="noopener">
+          <img class="link-icon" src="assets/github.svg" width="32" height="32" alt="">
+          <span class="link-title">Source Code</span>
+          <span class="link-address">github.com/Spacial-Dragons/RoboKit</span>
+        </a>
+
+        <div class="card copy desktop-half">
+          <p>The Swift Framework to <strong>control</strong> <strong>Robots</strong> from <strong>visionOS</strong>.</p>
+        </div>
+      </section>
+
+      <section class="project speaker-grid" aria-labelledby="public-speaker">
+        <h2 id="public-speaker">Public Speaker</h2>
+
+        <article class="card image-card">
+          <a class="preview"
+            href="https://www.linkedin.com/posts/matt-novoselov_nslondon-visionos-spatialcomputing-activity-7507039136781037568-rfuE"
+            target="_blank" rel="noopener" aria-labelledby="nslondon">
+            <img src="static/speaker_2.webp" width="1920" height="1284" alt="" loading="lazy">
+            <h3 class="glass-caption" id="nslondon">NSLondon Meetup</h3>
+          </a>
+        </article>
+
+        <article class="card image-card speaker-card--wide">
+          <a class="preview" href="https://youtu.be/Eh10rG9tRfE" target="_blank" rel="noopener" aria-labelledby="iosdevuk">
+            <img src="static/speaker_5.webp" width="1920" height="1080" alt="" loading="lazy">
+            <h3 class="glass-caption" id="iosdevuk">iOSDevUK 2026 Conference</h3>
+          </a>
+        </article>
+
+        <article class="card image-card">
+          <a class="preview" href="https://www.youtube.com/watch?v=ZFo-iLvL8t8" target="_blank" rel="noopener" aria-labelledby="do-ios">
+            <img src="static/speaker_7.webp" width="4032" height="3024" alt="" loading="lazy">
+            <h3 class="glass-caption" id="do-ios">Do iOS 2026 Conference</h3>
+          </a>
+        </article>
+
+        <article class="card image-card speaker-card--wide">
+          <a class="preview" href="https://lnkd.in/p/eaRQpc6U" target="_blank" rel="noopener" aria-labelledby="roundtable">
+            <img src="static/speaker_1.webp" width="2560" height="1440" alt="" loading="lazy">
+            <h3 class="glass-caption" id="roundtable">Roundtable Apple Developer Academy</h3>
+          </a>
+        </article>
+
+        <article class="card image-card">
+          <a class="preview" href="https://youtu.be/_r3oAOmOUDI" target="_blank" rel="noopener" aria-labelledby="swiftcon">
+            <img src="static/speaker_6.webp" width="2048" height="1352" alt="" loading="lazy">
+            <h3 class="glass-caption" id="swiftcon">SwiftCon 2026 Conference</h3>
+          </a>
+        </article>
+
+        <article class="card image-card">
+          <a class="preview" href="https://vimeo.com/1213913951" target="_blank" rel="noopener" aria-labelledby="academy-anniversary">
+            <img src="static/speaker_3.webp" width="4096" height="2160" alt="" loading="lazy">
+            <h3 class="glass-caption" id="academy-anniversary">10 Years of Apple Developer Academy</h3>
+          </a>
+        </article>
+
+        <article class="card image-card">
+          <a class="preview" href="https://lnkd.in/p/eHUf_hdh" target="_blank" rel="noopener" aria-labelledby="icsr">
+            <img src="static/speaker_4.webp" width="1024" height="768" alt="" loading="lazy">
+            <h3 class="glass-caption" id="icsr">ICSR 2025 Conference</h3>
+          </a>
+        </article>
+
+        <article class="card image-card">
+          <a class="preview" href="https://lnkd.in/p/eC5ZTNWA" target="_blank" rel="noopener" aria-labelledby="staffordshire">
+            <img src="static/speaker_8.webp" width="768" height="661" alt="" loading="lazy">
+            <h3 class="glass-caption" id="staffordshire">Guest Lecture at the University of Staffordshire London</h3>
+          </a>
+        </article>
+
+        <article class="card image-card speaker-card--wide">
+          <a class="preview" href="https://lnkd.in/p/eaqCFaQ5" target="_blank" rel="noopener" aria-labelledby="unitedxr">
+            <img src="static/speaker-unitedxr-2026.webp" width="1280" height="960" alt="" loading="lazy">
+            <h3 class="glass-caption" id="unitedxr">UnitedXR Europe 2026 Conference</h3>
+          </a>
+        </article>
+      </section>
+    </div>
+  </main>
 </body>
 </html>
