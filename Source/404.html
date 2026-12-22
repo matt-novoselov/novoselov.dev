@@ -1,58 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
-    <title>Page Not Found — Matt Novoselov</title>
-    <style>
-        body {
-            margin: 0;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-color: #f5f5f5; /* Blank background color */
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
-        .container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        h1 {
-            font-size: 3rem;
-            color: #333;
-            margin-bottom: 20px;
-        }
-        .button {
-            background-color: #dcdcdc; /* Slightly gray button */
-            border: none;
-            border-radius: 50px; /* Capsule shape */
-            padding: 10px 20px;
-            font-size: 1rem;
-            font-weight: 500; /* Medium font weight */
-            color: #333;
-            text-decoration: none;
-            display: inline-block;
-            transition: background-color 0.3s ease;
-            margin-top: 20px;
-        }
-        .button:hover {
-            background-color: #b0b0b0; /* Slightly darker gray on hover */
-        }
-        dotlottie-player {
-            margin-bottom: 20px;
-        }
-    </style>
-    <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Page Not Found — Matt Novoselov</title>
+  <style>
+    body {
+      display: grid;
+      min-height: 100vh;
+      margin: 0;
+      box-sizing: border-box;
+      padding: 1.5rem;
+      place-items: center;
+      background: #f5f5f5;
+      color: #333;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .duck {
+      display: block;
+      width: min(200px, 100%);
+      aspect-ratio: 1;
+      margin: 0 auto 1.25rem;
+    }
+
+    h1 {
+      margin: 0 0 2.5rem;
+      font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .home-link {
+      display: inline-block;
+      padding: .625rem 1.25rem;
+      border-radius: 999px;
+      background: #dcdcdc;
+      color: inherit;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .home-link:hover {
+      background: #b0b0b0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .duck {
+        display: none;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <dotlottie-player src="static/duck404.lottie" background="transparent" speed="1" style="width: 200px; height: 200px;" loop autoplay></dotlottie-player>
-        <h1>Page Not Found</h1>
-        <a href="/" class="button">Go Back to Main</a>
-    </div>
+  <main>
+    <h1>Page Not Found</h1>
+    <a href="/" class="home-link">Go Back to Main</a>
+  </main>
+  <script>
+    const projectPath = "/novoselov.dev/";
+    const isProjectPath = location.pathname.startsWith(projectPath) || location.pathname === "/novoselov.dev";
+    const isLocalFile = location.protocol === "file:";
+    const siteRoot = isLocalFile ? "./" : isProjectPath ? projectPath : "/";
+    document.querySelector(".home-link").href = isLocalFile ? "index.html" : siteRoot;
+
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const duck = document.createElement("video");
+      duck.className = "duck";
+      duck.setAttribute("aria-hidden", "true");
+      duck.muted = true;
+      duck.playsInline = true;
+      duck.autoplay = true;
+      duck.loop = true;
+      duck.poster = siteRoot + "static/duck404-poster.webp";
+      duck.src = siteRoot + "static/duck404.mp4";
+      document.querySelector("main").prepend(duck);
+    }
+  </script>
 </body>
 </html>
