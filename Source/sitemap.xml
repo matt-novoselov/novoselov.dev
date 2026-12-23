@@ -3,7 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://novoselov.dev/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://novoselov.dev/assets/matt-avatar.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/vfm-iphone-duo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/vfm_hod_s3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/findy_video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/swift_student_challenge_image.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/topple_tower_title_image.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/topple_tower_promo_image.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://novoselov.dev/static/robokit_video.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://novoselov.dev/static/speaker_1.webp</image:loc>
     </image:image>
