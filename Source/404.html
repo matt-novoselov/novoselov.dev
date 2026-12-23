@@ -58,10 +58,8 @@
     <a href="/" class="home-link">Go Back to Main</a>
   </main>
   <script>
-    const projectPath = "/novoselov.dev/";
-    const isProjectPath = location.pathname.startsWith(projectPath) || location.pathname === "/novoselov.dev";
     const isLocalFile = location.protocol === "file:";
-    const siteRoot = isLocalFile ? "./" : isProjectPath ? projectPath : "/";
+    const siteRoot = isLocalFile ? "./" : "/";
     document.querySelector(".home-link").href = isLocalFile ? "index.html" : siteRoot;
 
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
