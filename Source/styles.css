@@ -333,6 +333,10 @@ img {
   font-weight: inherit;
 }
 
+.glass-caption h3 {
+  font: inherit;
+}
+
 .glass-caption-detail {
   display: block;
   margin-top: .125rem;
