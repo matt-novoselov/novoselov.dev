@@ -473,6 +473,10 @@ img {
 
   .speaker-grid > .speaker-card--wide {
     grid-column: span 2;
+    aspect-ratio: 16 / 9;
+  }
+
+  .speaker-grid > .speaker-card--panoramic {
     aspect-ratio: 8 / 3;
   }
 
